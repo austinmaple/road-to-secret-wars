@@ -1,631 +1,624 @@
-{\rtf1\ansi\ansicpg1252\cocoartf2910
-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
-{\colortbl;\red255\green255\blue255;}
-{\*\expandedcolortbl;;}
-\margl1440\margr1440\vieww14920\viewh16380\viewkind0
-\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <!-- iOS Web App / Home Screen Icon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./apple-touch-icon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Secret Wars 2027">
+  <meta name="theme-color" content="#0b0d12">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Road to Secret Wars: 2027 MCU Checklist</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            cinema: {
+              bg: '#09090d',
+              card: '#111218',
+              cardHover: '#171923',
+              border: '#232634',
+              red: '#e23636',
+              redDark: '#b91c1c',
+              gold: '#eab308',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #09090d;
+      background-image:
+        radial-gradient(ellipse 80% 45% at 50% -10%, rgba(226, 54, 54, 0.14), transparent 65%),
+        radial-gradient(ellipse 50% 35% at 85% 10%, rgba(234, 179, 8, 0.06), transparent 60%);
+      color: #e5e7eb;
+    }
+    .custom-checkbox:checked + .checkbox-visual {
+      background-color: #e23636;
+      border-color: #e23636;
+    }
+    .custom-checkbox:checked + .checkbox-visual svg {
+      opacity: 1;
+      transform: scale(1);
+    }
+    .act-content {
+      transition: max-height 0.35s ease, opacity 0.25s ease;
+    }
+    /* Subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #09090d;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #232634;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #374151;
+    }
+  </style>
+</head>
+<body class="min-h-screen font-sans antialiased selection:bg-red-600/30 selection:text-red-200">
 
-\f0\fs24 \cf0 <!DOCTYPE html>\
-<html lang="en" class="dark">\
-<head>\
-  <!-- iOS Web App / Home Screen Icon -->\
-  <link rel="icon" type="image/png" sizes="32x32" href="./apple-touch-icon.png">\
-  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">\
-  <meta name="apple-mobile-web-app-capable" content="yes">\
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">\
-  <meta name="apple-mobile-web-app-title" content="Secret Wars 2027">\
-  <meta name="theme-color" content="#0b0d12">\
-  <meta charset="UTF-8" />\
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />\
-  <title>Road to Secret Wars: 2027 MCU Checklist</title>\
-  <script src="https://cdn.tailwindcss.com"></script>\
-  <link rel="preconnect" href="https://fonts.googleapis.com" />\
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />\
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />\
-  <script>\
-    tailwind.config = \{\
-      darkMode: 'class',\
-      theme: \{\
-        extend: \{\
-          fontFamily: \{\
-            sans: ['Inter', 'system-ui', 'sans-serif'],\
-          \},\
-          colors: \{\
-            cinema: \{\
-              bg: '#09090d',\
-              card: '#111218',\
-              cardHover: '#171923',\
-              border: '#232634',\
-              red: '#e23636',\
-              redDark: '#b91c1c',\
-              gold: '#eab308',\
-            \}\
-          \}\
-        \}\
-      \}\
-    \}\
-  </script>\
-  <style>\
-    body \{\
-      background-color: #09090d;\
-      background-image:\
-        radial-gradient(ellipse 80% 45% at 50% -10%, rgba(226, 54, 54, 0.14), transparent 65%),\
-        radial-gradient(ellipse 50% 35% at 85% 10%, rgba(234, 179, 8, 0.06), transparent 60%);\
-      color: #e5e7eb;\
-    \}\
-    .custom-checkbox:checked + .checkbox-visual \{\
-      background-color: #e23636;\
-      border-color: #e23636;\
-    \}\
-    .custom-checkbox:checked + .checkbox-visual svg \{\
-      opacity: 1;\
-      transform: scale(1);\
-    \}\
-    .act-content \{\
-      transition: max-height 0.35s ease, opacity 0.25s ease;\
-    \}\
-    /* Subtle scrollbar */\
-    ::-webkit-scrollbar \{\
-      width: 8px;\
-      height: 8px;\
-    \}\
-    ::-webkit-scrollbar-track \{\
-      background: #09090d;\
-    \}\
-    ::-webkit-scrollbar-thumb \{\
-      background: #232634;\
-      border-radius: 9999px;\
-    \}\
-    ::-webkit-scrollbar-thumb:hover \{\
-      background: #374151;\
-    \}\
-  </style>\
-</head>\
-<body class="min-h-screen font-sans antialiased selection:bg-red-600/30 selection:text-red-200">\
-\
-  <!-- Main Container -->\
-  <div class="mx-auto max-w-5xl px-4 py-8 sm:px-6 lg:px-8">\
-\
-    <!-- Header Card -->\
-    <header class="rounded-2xl border border-cinema-border bg-cinema-card/90 p-6 shadow-2xl backdrop-blur-md sm:p-8">\
-      <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">\
-        <div>\
-          <div class="mb-2 inline-flex items-center gap-2 rounded-full border border-red-500/30 bg-red-500/10 px-3 py-1 text-xs font-semibold tracking-wide text-red-400">\
-            <span class="h-1.5 w-1.5 rounded-full bg-red-500 animate-pulse"></span>\
-            JAN 1, 2027 \'96 DEC 17, 2027\
-          </div>\
-          <h1 class="text-2xl font-extrabold tracking-tight text-white sm:text-4xl">\
-            Road to Secret Wars: <span class="bg-gradient-to-r from-red-500 to-amber-400 bg-clip-text text-transparent">2027 MCU Checklist</span>\
-          </h1>\
-          <p class="mt-2 max-w-2xl text-sm text-slate-400 sm:text-base">\
-            Chronological canon watchlist with the Defenders-verse, Legacy Spider-Man/Venom, Fox X-Men, and Void cameo prep\'97paced across the year leading into <em>Avengers: Secret Wars</em>.\
-          </p>\
-        </div>\
-\
-        <!-- Countdown Badge -->\
-        <div class="shrink-0 rounded-xl border border-cinema-border bg-slate-900/80 px-4 py-3 text-center sm:min-w-[160px]">\
-          <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400" id="countdown-label">Countdown to Secret Wars</div>\
-          <div class="mt-1 text-2xl font-extrabold tabular-nums text-amber-400" id="countdown-days">364</div>\
-          <div class="text-xs text-slate-500">days until Dec 17, 2027</div>\
-        </div>\
-      </div>\
-\
-      <!-- Overall Progress Bar -->\
-      <div class="mt-6">\
-        <div class="mb-2 flex items-center justify-between text-sm">\
-          <span class="font-medium text-slate-300">Overall Progress</span>\
-          <div class="flex items-center gap-2">\
-            <span id="overall-count" class="font-semibold tabular-nums text-white">0 / 0</span>\
-            <span id="overall-percent" class="rounded-md bg-red-500/15 px-2 py-0.5 text-xs font-bold tabular-nums text-red-400">0%</span>\
-          </div>\
-        </div>\
-        <div class="h-3 w-full overflow-hidden rounded-full bg-slate-800/90 p-0.5">\
-          <div id="overall-bar" class="h-full rounded-full bg-gradient-to-r from-red-600 via-red-500 to-amber-400 transition-all duration-500 ease-out" style="width: 0%;"></div>\
-        </div>\
-      </div>\
-\
-      <!-- Controls: Search, Filters, Actions -->\
-      <div class="mt-6 flex flex-col gap-3 border-t border-cinema-border pt-5 lg:flex-row lg:items-center lg:justify-between">\
-        <!-- Search -->\
-        <div class="relative w-full lg:max-w-xs">\
-          <svg class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">\
-            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z" />\
-          </svg>\
-          <input\
-            type="text"\
-            id="search-input"\
-            placeholder="Search movies, series, dates..."\
-            class="w-full rounded-xl border border-cinema-border bg-slate-950/70 py-2 pl-9 pr-3 text-sm text-white placeholder-slate-500 outline-none transition focus:border-red-500/70 focus:ring-2 focus:ring-red-500/20"\
-          />\
-        </div>\
-\
-        <!-- Filter Pills -->\
-        <div class="flex flex-wrap items-center gap-1.5" id="filter-buttons">\
-          <button data-filter="all" class="filter-btn rounded-lg bg-red-600 px-3 py-1.5 text-xs font-semibold text-white transition">All</button>\
-          <button data-filter="unwatched" class="filter-btn rounded-lg border border-cinema-border bg-slate-900/70 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-600 hover:text-white">Unwatched</button>\
-          <button data-filter="watched" class="filter-btn rounded-lg border border-cinema-border bg-slate-900/70 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-600 hover:text-white">Watched</button>\
-          <button data-filter="movies" class="filter-btn rounded-lg border border-cinema-border bg-slate-900/70 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-600 hover:text-white">Movies</button>\
-          <button data-filter="series" class="filter-btn rounded-lg border border-cinema-border bg-slate-900/70 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-600 hover:text-white">Series</button>\
-        </div>\
-\
-        <!-- Expand/Collapse & Reset -->\
-        <div class="flex items-center gap-2">\
-          <button id="toggle-all-btn" class="rounded-lg border border-cinema-border bg-slate-900/70 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-600 hover:text-white">\
-            Collapse All\
-          </button>\
-          <button id="reset-btn" class="rounded-lg border border-red-900/60 bg-red-950/40 px-3 py-1.5 text-xs font-semibold text-red-400 transition hover:bg-red-900/50 hover:text-red-200">\
-            Reset Progress\
-          </button>\
-        </div>\
-      </div>\
-    </header>\
-\
-    <!-- Acts Container -->\
-    <main id="acts-container" class="mt-6 space-y-5"></main>\
-\
-    <!-- Empty State -->\
-    <div id="empty-state" class="mt-8 hidden rounded-2xl border border-dashed border-cinema-border bg-cinema-card/60 p-10 text-center">\
-      <p class="text-base font-semibold text-slate-300">No titles match your current filter.</p>\
-      <p class="mt-1 text-sm text-slate-500">Try clearing your search or switching back to "All".</p>\
-    </div>\
-\
-    <!-- Footer -->\
-    <footer class="mt-10 pb-6 text-center text-xs text-slate-500">\
-      Progress is automatically saved in your browser's local storage. Enjoy the 2027 road to <em>Avengers: Secret Wars</em>!\
-    </footer>\
-  </div>\
-\
-  <!-- Custom Reset Confirmation Modal (No alert/confirm) -->\
-  <div id="reset-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm">\
-    <div class="w-full max-w-sm rounded-2xl border border-cinema-border bg-cinema-card p-6 shadow-2xl">\
-      <h2 class="text-lg font-bold text-white">Reset Watchlist Progress?</h2>\
-      <p class="mt-2 text-sm text-slate-400">\
-        This will uncheck every movie and series in your 2027 checklist. This action cannot be undone.\
-      </p>\
-      <div class="mt-6 flex justify-end gap-2">\
-        <button id="cancel-reset-btn" class="rounded-lg border border-cinema-border bg-slate-900 px-4 py-2 text-sm font-medium text-slate-300 transition hover:bg-slate-800 hover:text-white">\
-          Cancel\
-        </button>\
-        <button id="confirm-reset-btn" class="rounded-lg bg-red-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-red-500">\
-          Yes, Reset All\
-        </button>\
-      </div>\
-    </div>\
-  </div>\
-\
-  <script>\
-    // Storage key for persistent progress\
-    const STORAGE_KEY = 'mcu_secret_wars_2027_progress_v1';\
-\
-    // Exact finalized watchlist organized by Act with realistic, evenly paced 2027 target dates\
-    const WATCHLIST_DATA = [\
-      \{\
-        id: 'act-1',\
-        title: 'Act 1: Ancient History & Early 20th Century',\
-        dateRange: 'Jan 1 \'96 Jan 13, 2027',\
-        items: [\
-          \{ id: 'eyes-of-wakanda', title: 'Eyes of Wakanda', type: 'Animated Series', year: '2025', targetDate: 'Jan 1 \'96 Jan 5' \},\
-          \{ id: 'cap-first-avenger', title: 'Captain America: The First Avenger', type: 'Movie', year: '2011', targetDate: 'Jan 7' \},\
-          \{ id: 'agent-carter-oneshot', title: 'Marvel One-Shot: Agent Carter', type: 'Short', year: '2013', targetDate: 'Jan 9' \},\
-          \{ id: 'captain-marvel', title: 'Captain Marvel', type: 'Movie', year: '2019', targetDate: 'Jan 12' \}\
-        ]\
-      \},\
-      \{\
-        id: 'act-2',\
-        title: 'Act 2: Phase 1 & Early Heroes (2008\'962012)',\
-        dateRange: 'Jan 15 \'96 Jan 29, 2027',\
-        items: [\
-          \{ id: 'iron-man-1', title: 'Iron Man', type: 'Movie', year: '2008', targetDate: 'Jan 15' \},\
-          \{ id: 'iron-man-2', title: 'Iron Man 2', type: 'Movie', year: '2010', targetDate: 'Jan 18' \},\
-          \{ id: 'incredible-hulk', title: 'The Incredible Hulk', type: 'Movie', year: '2008', targetDate: 'Jan 21' \},\
-          \{ id: 'thor-1', title: 'Thor', type: 'Movie', year: '2011', targetDate: 'Jan 24' \},\
-          \{ id: 'the-avengers', title: 'The Avengers', type: 'Movie', year: '2012', targetDate: 'Jan 28' \}\
-        ]\
-      \},\
-      \{\
-        id: 'act-3',\
-        title: 'Act 3: Phase 2 & Street-Level Rising (2012\'962015)',\
-        dateRange: 'Jan 31 \'96 Mar 26, 2027',\
-        items: [\
-          \{ id: 'thor-dark-world', title: 'Thor: The Dark World', type: 'Movie', year: '2013', targetDate: 'Jan 31' \},\
-          \{ id: 'iron-man-3', title: 'Iron Man 3', type: 'Movie', year: '2013', targetDate: 'Feb 3' \},\
-          \{ id: 'cap-winter-soldier', title: 'Captain America: The Winter Soldier', type: 'Movie', year: '2014', targetDate: 'Feb 6' \},\
-          \{ id: 'gotg-1', title: 'Guardians of the Galaxy', type: 'Movie', year: '2014', targetDate: 'Feb 9' \},\
-          \{ id: 'gotg-2', title: 'Guardians of the Galaxy Vol. 2', type: 'Movie', year: '2017', targetDate: 'Feb 12' \},\
-          \{ id: 'daredevil-s1', title: 'Daredevil \'97 Season 1', type: 'Series', year: '2015', targetDate: 'Feb 13 \'96 Feb 20' \},\
-          \{ id: 'jessica-jones-s1', title: 'Jessica Jones \'97 Season 1', type: 'Series', year: '2015', targetDate: 'Feb 21 \'96 Feb 28' \},\
-          \{ id: 'age-of-ultron', title: 'Avengers: Age of Ultron', type: 'Movie', year: '2015', targetDate: 'Mar 2' \},\
-          \{ id: 'ant-man-1', title: 'Ant-Man', type: 'Movie', year: '2015', targetDate: 'Mar 4' \},\
-          \{ id: 'daredevil-s2', title: 'Daredevil \'97 Season 2', type: 'Series', year: '2016', targetDate: 'Mar 5 \'96 Mar 11' \},\
-          \{ id: 'luke-cage-s1', title: 'Luke Cage \'97 Season 1', type: 'Series', year: '2016', targetDate: 'Mar 12 \'96 Mar 17' \},\
-          \{ id: 'iron-fist-s1', title: 'Iron Fist \'97 Season 1', type: 'Series', year: '2017', targetDate: 'Mar 18 \'96 Mar 22' \},\
-          \{ id: 'the-defenders', title: 'The Defenders', type: 'Series', year: '2017', targetDate: 'Mar 23 \'96 Mar 26' \}\
-        ]\
-      \},\
-      \{\
-        id: 'act-4',\
-        title: 'Act 4: Civil War, The Defenders Aftermath & The Blip (2016\'962023)',\
-        dateRange: 'Mar 28 \'96 May 10, 2027',\
-        items: [\
-          \{ id: 'cap-civil-war', title: 'Captain America: Civil War', type: 'Movie', year: '2016', targetDate: 'Mar 28' \},\
-          \{ id: 'black-widow', title: 'Black Widow', type: 'Movie', year: '2021', targetDate: 'Mar 31' \},\
-          \{ id: 'black-panther', title: 'Black Panther', type: 'Movie', year: '2018', targetDate: 'Apr 3' \},\
-          \{ id: 'spider-man-homecoming', title: 'Spider-Man: Homecoming', type: 'Movie', year: '2017', targetDate: 'Apr 6' \},\
-          \{ id: 'punisher-s1', title: 'The Punisher \'97 Season 1', type: 'Series', year: '2017', targetDate: 'Apr 7 \'96 Apr 13' \},\
-          \{ id: 'doctor-strange-1', title: 'Doctor Strange', type: 'Movie', year: '2016', targetDate: 'Apr 15' \},\
-          \{ id: 'daredevil-s3', title: 'Daredevil \'97 Season 3', type: 'Series', year: '2018', targetDate: 'Apr 16 \'96 Apr 22' \},\
-          \{ id: 'thor-ragnarok', title: 'Thor: Ragnarok', type: 'Movie', year: '2017', targetDate: 'Apr 24' \},\
-          \{ id: 'punisher-s2', title: 'The Punisher \'97 Season 2', type: 'Series', year: '2019', targetDate: 'Apr 25 \'96 May 1' \},\
-          \{ id: 'ant-man-wasp', title: 'Ant-Man and the Wasp', type: 'Movie', year: '2018', targetDate: 'May 4' \},\
-          \{ id: 'infinity-war', title: 'Avengers: Infinity War', type: 'Movie', year: '2018', targetDate: 'May 7' \},\
-          \{ id: 'endgame', title: 'Avengers: Endgame', type: 'Movie', year: '2019', targetDate: 'May 10' \}\
-        ]\
-      \},\
-      \{\
-        id: 'act-5',\
-        title: 'Act 5: The Multiverse Opens (2023\'962024)',\
-        dateRange: 'May 11 \'96 Jun 27, 2027',\
-        items: [\
-          \{ id: 'loki-s1', title: 'Loki \'97 Season 1', type: 'Series', year: '2021', targetDate: 'May 11 \'96 May 15' \},\
-          \{ id: 'what-if-s1', title: 'What If...? \'97 Season 1', type: 'Animated Series', year: '2021', targetDate: 'May 16 \'96 May 20' \},\
-          \{ id: 'wandavision', title: 'WandaVision', type: 'Series', year: '2021', targetDate: 'May 21 \'96 May 26' \},\
-          \{ id: 'shang-chi', title: 'Shang-Chi and the Legend of the Ten Rings', type: 'Movie', year: '2021', targetDate: 'May 28' \},\
-          \{ id: 'fatws', title: 'The Falcon and the Winter Soldier', type: 'Series', year: '2021', targetDate: 'May 29 \'96 Jun 3' \},\
-          \{ id: 'far-from-home', title: 'Spider-Man: Far From Home', type: 'Movie', year: '2019', targetDate: 'Jun 5' \},\
-          \{ id: 'eternals', title: 'Eternals', type: 'Movie', year: '2021', targetDate: 'Jun 8' \},\
-          \{ id: 'raimi-sm1', title: 'Spider-Man', type: 'Legacy Movie', year: '2002', targetDate: 'Jun 10' \},\
-          \{ id: 'raimi-sm2', title: 'Spider-Man 2', type: 'Legacy Movie', year: '2004', targetDate: 'Jun 12' \},\
-          \{ id: 'raimi-sm3', title: 'Spider-Man 3', type: 'Legacy Movie', year: '2007', targetDate: 'Jun 14' \},\
-          \{ id: 'tasm-1', title: 'The Amazing Spider-Man', type: 'Legacy Movie', year: '2012', targetDate: 'Jun 17' \},\
-          \{ id: 'tasm-2', title: 'The Amazing Spider-Man 2', type: 'Legacy Movie', year: '2014', targetDate: 'Jun 19' \},\
-          \{ id: 'venom-1', title: 'Venom', type: 'Legacy Movie', year: '2018', targetDate: 'Jun 22' \},\
-          \{ id: 'venom-2', title: 'Venom: Let There Be Carnage', type: 'Legacy Movie', year: '2021', targetDate: 'Jun 24' \},\
-          \{ id: 'no-way-home', title: 'Spider-Man: No Way Home', type: 'Movie', year: '2021', targetDate: 'Jun 27' \}\
-        ]\
-      \},\
-      \{\
-        id: 'act-6',\
-        title: 'Act 6: Multiverse of Madness & Cosmic Expansion (2024\'962025)',\
-        dateRange: 'Jun 30 \'96 Sep 7, 2027',\
-        items: [\
-          \{ id: 'multiverse-of-madness', title: 'Doctor Strange in the Multiverse of Madness', type: 'Movie', year: '2022', targetDate: 'Jun 30' \},\
-          \{ id: 'hawkeye', title: 'Hawkeye', type: 'Series', year: '2021', targetDate: 'Jul 1 \'96 Jul 6' \},\
-          \{ id: 'moon-knight', title: 'Moon Knight', type: 'Series', year: '2022', targetDate: 'Jul 7 \'96 Jul 12' \},\
-          \{ id: 'wakanda-forever', title: 'Black Panther: Wakanda Forever', type: 'Movie', year: '2022', targetDate: 'Jul 14' \},\
-          \{ id: 'echo', title: 'Echo', type: 'Series', year: '2024', targetDate: 'Jul 15 \'96 Jul 19' \},\
-          \{ id: 'she-hulk', title: 'She-Hulk: Attorney at Law', type: 'Series', year: '2022', targetDate: 'Jul 20 \'96 Jul 25' \},\
-          \{ id: 'ms-marvel', title: 'Ms. Marvel', type: 'Series', year: '2022', targetDate: 'Jul 26 \'96 Jul 31' \},\
-          \{ id: 'love-and-thunder', title: 'Thor: Love and Thunder', type: 'Movie', year: '2022', targetDate: 'Aug 2' \},\
-          \{ id: 'ironheart', title: 'Ironheart', type: 'Series', year: '2025', targetDate: 'Aug 3 \'96 Aug 8' \},\
-          \{ id: 'werewolf-by-night', title: 'Werewolf by Night', type: 'Special', year: '2022', targetDate: 'Aug 10' \},\
-          \{ id: 'gotg-holiday', title: 'The Guardians of the Galaxy Holiday Special', type: 'Special', year: '2022', targetDate: 'Aug 12' \},\
-          \{ id: 'quantumania', title: 'Ant-Man and the Wasp: Quantumania', type: 'Movie', year: '2023', targetDate: 'Aug 15' \},\
-          \{ id: 'gotg-3', title: 'Guardians of the Galaxy Vol. 3', type: 'Movie', year: '2023', targetDate: 'Aug 18' \},\
-          \{ id: 'secret-invasion', title: 'Secret Invasion', type: 'Series', year: '2023', targetDate: 'Aug 19 \'96 Aug 23' \},\
-          \{ id: 'the-marvels', title: 'The Marvels', type: 'Movie', year: '2023', targetDate: 'Aug 25' \},\
-          \{ id: 'loki-s2', title: 'Loki \'97 Season 2', type: 'Series', year: '2023', targetDate: 'Aug 26 \'96 Aug 31' \},\
-          \{ id: 'what-if-s2', title: 'What If...? \'97 Season 2', type: 'Animated Series', year: '2023', targetDate: 'Sep 1 \'96 Sep 4' \},\
-          \{ id: 'what-if-s3', title: 'What If...? \'97 Season 3', type: 'Animated Series', year: '2024', targetDate: 'Sep 5 \'96 Sep 8' \}\
-        ]\
-      \},\
-      \{\
-        id: 'act-7',\
-        title: "Act 7: The Void, Fox's X-Men & Deadpool",\
-        dateRange: 'Sep 10 \'96 Oct 18, 2027',\
-        items: [\
-          \{ id: 'blade-1998', title: 'Blade', type: 'Void Prep Movie', year: '1998', targetDate: 'Sep 10' \},\
-          \{ id: 'daredevil-2003', title: 'Daredevil', type: 'Void Prep Movie', year: '2003', targetDate: 'Sep 12' \},\
-          \{ id: 'ff-2005', title: 'Fantastic Four', type: 'Void Prep Movie', year: '2005', targetDate: 'Sep 15' \},\
-          \{ id: 'ff-2007', title: 'Fantastic Four: Rise of the Silver Surfer', type: 'Void Prep Movie', year: '2007', targetDate: 'Sep 18' \},\
-          \{ id: 'x-men-1', title: 'X-Men', type: 'Fox Movie', year: '2000', targetDate: 'Sep 21' \},\
-          \{ id: 'x2', title: 'X2', type: 'Fox Movie', year: '2003', targetDate: 'Sep 24' \},\
-          \{ id: 'x-men-3', title: 'X-Men: The Last Stand', type: 'Fox Movie', year: '2006', targetDate: 'Sep 26' \},\
-          \{ id: 'x-men-origins', title: 'X-Men Origins: Wolverine', type: 'Fox Movie', year: '2009', targetDate: 'Sep 29' \},\
-          \{ id: 'first-class', title: 'X-Men: First Class', type: 'Fox Movie', year: '2011', targetDate: 'Oct 2' \},\
-          \{ id: 'the-wolverine', title: 'The Wolverine', type: 'Fox Movie', year: '2013', targetDate: 'Oct 5' \},\
-          \{ id: 'dofp', title: 'X-Men: Days of Future Past', type: 'Fox Movie', year: '2014', targetDate: 'Oct 8' \},\
-          \{ id: 'deadpool-1', title: 'Deadpool', type: 'Fox Movie', year: '2016', targetDate: 'Oct 10' \},\
-          \{ id: 'deadpool-2', title: 'Deadpool 2', type: 'Fox Movie', year: '2018', targetDate: 'Oct 13' \},\
-          \{ id: 'logan', title: 'Logan', type: 'Fox Movie', year: '2017', targetDate: 'Oct 16' \},\
-          \{ id: 'deadpool-wolverine', title: 'Deadpool & Wolverine', type: 'Movie', year: '2024', targetDate: 'Oct 18' \}\
-        ]\
-      \},\
-      \{\
-        id: 'act-8',\
-        title: 'Act 8: The Road to Doomsday & Secret Wars',\
-        dateRange: 'Oct 20 \'96 Dec 17, 2027',\
-        items: [\
-          \{ id: 'marvel-zombies', title: 'Marvel Zombies', type: 'Animated Series', year: '2025', targetDate: 'Oct 20 \'96 Oct 24' \},\
-          \{ id: 'wonder-man', title: 'Wonder Man', type: 'Series', year: '2026', targetDate: 'Oct 25 \'96 Oct 31' \},\
-          \{ id: 'born-again-s1', title: 'Daredevil: Born Again \'97 Season 1', type: 'Series', year: '2025', targetDate: 'Nov 1 \'96 Nov 7' \},\
-          \{ id: 'born-again-s2', title: 'Daredevil: Born Again \'97 Season 2', type: 'Series', year: '2026', targetDate: 'Nov 8 \'96 Nov 14' \},\
-          \{ id: 'punisher-special', title: 'The Punisher: One Last Kill', type: 'Special', year: '2026', targetDate: 'Nov 16' \},\
-          \{ id: 'brand-new-day', title: 'Spider-Man: Brand New Day', type: 'Movie', year: '2026', targetDate: 'Nov 19' \},\
-          \{ id: 'born-again-s3', title: 'Daredevil: Born Again \'97 Season 3', type: 'Series', year: '2027', targetDate: 'Nov 20 \'96 Nov 26' \},\
-          \{ id: 'agatha-all-along', title: 'Agatha All Along', type: 'Series', year: '2024', targetDate: 'Nov 27 \'96 Dec 1' \},\
-          \{ id: 'vision-quest', title: 'VisionQuest', type: 'Series', year: '2026', targetDate: 'Dec 2 \'96 Dec 6' \},\
-          \{ id: 'brave-new-world', title: 'Captain America: Brave New World', type: 'Movie', year: '2025', targetDate: 'Dec 8' \},\
-          \{ id: 'thunderbolts', title: 'Thunderbolts*', type: 'Movie', year: '2025', targetDate: 'Dec 10' \},\
-          \{ id: 'ff-first-steps', title: 'The Fantastic Four: First Steps', type: 'Movie', year: '2025', targetDate: 'Dec 13' \},\
-          \{ id: 'avengers-doomsday', title: 'Avengers: Doomsday', type: 'Movie', year: '2026', targetDate: 'Dec 15' \},\
-          \{ id: 'secret-wars', title: 'Avengers: Secret Wars', type: 'Theatrical Event', year: 'Dec 17, 2027', targetDate: 'Dec 17 (Theaters)' \}\
-        ]\
-      \}\
-    ];\
-\
-    // State\
-    let watchedMap = loadProgress();\
-    let collapsedActs = new Set();\
-    let activeFilter = 'all';\
-    let searchQuery = '';\
-\
-    // Helpers\
-    function loadProgress() \{\
-      try \{\
-        const raw = localStorage.getItem(STORAGE_KEY);\
-        return raw ? JSON.parse(raw) : \{\};\
-      \} catch (e) \{\
-        return \{\};\
-      \}\
-    \}\
-\
-    function saveProgress() \{\
-      try \{\
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(watchedMap));\
-      \} catch (e) \{\
-        // Ignore storage errors in restricted environments\
-      \}\
-    \}\
-\
-    function getBadgeStyle(type) \{\
-      if (type === 'Movie' || type === 'Theatrical Event') \{\
-        return 'bg-red-500/15 text-red-300 border-red-500/30';\
-      \}\
-      if (type === 'Series') \{\
-        return 'bg-blue-500/15 text-blue-300 border-blue-500/30';\
-      \}\
-      if (type === 'Animated Series') \{\
-        return 'bg-purple-500/15 text-purple-300 border-purple-500/30';\
-      \}\
-      if (type === 'Special' || type === 'Short') \{\
-        return 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30';\
-      \}\
-      if (type.includes('Legacy') || type.includes('Fox') || type.includes('Void Prep')) \{\
-        return 'bg-amber-500/15 text-amber-300 border-amber-500/30';\
-      \}\
-      return 'bg-slate-700/40 text-slate-300 border-slate-600/40';\
-    \}\
-\
-    function isMovieCategory(type) \{\
-      return type.includes('Movie') || type === 'Theatrical Event';\
-    \}\
-\
-    function isSeriesCategory(type) \{\
-      return type.includes('Series') || type === 'Special' || type === 'Short';\
-    \}\
-\
-    function updateCountdown() \{\
-      const target = new Date('2027-12-17T00:00:00');\
-      const now = new Date();\
-      const diffMs = target - now;\
-      const days = Math.max(0, Math.ceil(diffMs / (1000 * 60 * 60 * 24)));\
-      document.getElementById('countdown-days').textContent = days.toLocaleString();\
-      if (days === 0) \{\
-        document.getElementById('countdown-label').textContent = 'It Is Time!';\
-      \}\
-    \}\
-\
-    function updateOverallProgress() \{\
-      let total = 0;\
-      let watched = 0;\
-      WATCHLIST_DATA.forEach(act => \{\
-        act.items.forEach(item => \{\
-          total++;\
-          if (watchedMap[item.id]) watched++;\
-        \});\
-      \});\
-      const pct = total === 0 ? 0 : Math.round((watched / total) * 100);\
-      document.getElementById('overall-count').textContent = `$\{watched\} / $\{total\}`;\
-      document.getElementById('overall-percent').textContent = `$\{pct\}%`;\
-      document.getElementById('overall-bar').style.width = `$\{pct\}%`;\
-    \}\
-\
-    function itemMatchesFilter(item) \{\
-      const isWatched = !!watchedMap[item.id];\
-      if (activeFilter === 'watched' && !isWatched) return false;\
-      if (activeFilter === 'unwatched' && isWatched) return false;\
-      if (activeFilter === 'movies' && !isMovieCategory(item.type)) return false;\
-      if (activeFilter === 'series' && !isSeriesCategory(item.type)) return false;\
-\
-      if (searchQuery.trim() !== '') \{\
-        const q = searchQuery.toLowerCase();\
-        const hay = `$\{item.title\} $\{item.type\} $\{item.year\} $\{item.targetDate\}`.toLowerCase();\
-        if (!hay.includes(q)) return false;\
-      \}\
-      return true;\
-    \}\
-\
-    function renderWatchlist() \{\
-      const container = document.getElementById('acts-container');\
-      const emptyState = document.getElementById('empty-state');\
-      container.innerHTML = '';\
-\
-      let visibleActsCount = 0;\
-\
-      WATCHLIST_DATA.forEach(act => \{\
-        const filteredItems = act.items.filter(itemMatchesFilter);\
-        if (filteredItems.length === 0) return;\
-        visibleActsCount++;\
-\
-        const totalInAct = act.items.length;\
-        const watchedInAct = act.items.filter(i => watchedMap[i.id]).length;\
-        const actPct = Math.round((watchedInAct / totalInAct) * 100);\
-        const isCollapsed = collapsedActs.has(act.id);\
-\
-        const section = document.createElement('section');\
-        section.className = 'overflow-hidden rounded-2xl border border-cinema-border bg-cinema-card shadow-lg';\
-\
-        // Header button\
-        const headerBtn = document.createElement('button');\
-        headerBtn.type = 'button';\
-        headerBtn.className = 'flex w-full flex-col gap-3 px-5 py-4 text-left transition hover:bg-cinema-cardHover sm:flex-row sm:items-center sm:justify-between';\
-        headerBtn.addEventListener('click', () => \{\
-          if (collapsedActs.has(act.id)) \{\
-            collapsedActs.delete(act.id);\
-          \} else \{\
-            collapsedActs.add(act.id);\
-          \}\
-          renderWatchlist();\
-        \});\
-\
-        headerBtn.innerHTML = `\
-          <div class="flex items-start gap-3 sm:items-center">\
-            <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-slate-800 text-slate-300 transition-transform duration-200 $\{isCollapsed ? '-rotate-90' : ''\} sm:mt-0">\
-              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">\
-                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />\
-              </svg>\
-            </span>\
-            <div>\
-              <h2 class="text-base font-bold text-white sm:text-lg">$\{act.title\}</h2>\
-              <p class="mt-0.5 text-xs font-medium text-slate-400">Target: $\{act.dateRange\}</p>\
-            </div>\
-          </div>\
-          <div class="flex items-center gap-3 pl-9 sm:pl-0">\
-            <div class="w-24 overflow-hidden rounded-full bg-slate-800 h-1.5 hidden sm:block">\
-              <div class="h-full rounded-full $\{actPct === 100 ? 'bg-emerald-500' : 'bg-red-500'\} transition-all duration-300" style="width: $\{actPct\}%"></div>\
-            </div>\
-            <span class="rounded-full border px-2.5 py-0.5 text-xs font-semibold tabular-nums $\{actPct === 100 ? 'border-emerald-500/40 bg-emerald-500/15 text-emerald-300' : 'border-cinema-border bg-slate-900 text-slate-300'\}">\
-              $\{watchedInAct\} / $\{totalInAct\}\
-            </span>\
-          </div>\
-        `;\
-\
-        section.appendChild(headerBtn);\
-\
-        // Items list\
-        if (!isCollapsed) \{\
-          const list = document.createElement('ul');\
-          list.className = 'divide-y divide-cinema-border/70 border-t border-cinema-border';\
-\
-          filteredItems.forEach(item => \{\
-            const isWatched = !!watchedMap[item.id];\
-            const isFinale = item.id === 'secret-wars';\
-\
-            const li = document.createElement('li');\
-            li.className = `transition $\{isFinale ? 'bg-red-950/15' : ''\} hover:bg-cinema-cardHover/80`;\
-\
-            li.innerHTML = `\
-              <label class="flex cursor-pointer items-center gap-3.5 px-5 py-3.5 sm:gap-4">\
-                <input type="checkbox" class="custom-checkbox sr-only" data-id="$\{item.id\}" $\{isWatched ? 'checked' : ''\} />\
-                <span class="checkbox-visual flex h-5 w-5 shrink-0 items-center justify-center rounded-md border border-slate-600 bg-slate-900 transition">\
-                  <svg class="h-3.5 w-3.5 scale-75 text-white opacity-0 transition-all" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">\
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />\
-                  </svg>\
-                </span>\
-\
-                <div class="flex min-w-0 flex-1 flex-col gap-1.5 sm:flex-row sm:items-center sm:justify-between">\
-                  <div class="min-w-0">\
-                    <div class="flex flex-wrap items-center gap-2">\
-                      <span class="text-sm font-semibold transition $\{isWatched ? 'text-slate-500 line-through' : (isFinale ? 'text-amber-300' : 'text-slate-100')\}">\
-                        $\{item.title\}\
-                      </span>\
-                      <span class="text-xs font-medium text-slate-500">($\{item.year\})</span>\
-                    </div>\
-                  </div>\
-\
-                  <div class="flex flex-wrap items-center gap-2 shrink-0">\
-                    <span class="inline-flex items-center rounded-md border px-2 py-0.5 text-[11px] font-semibold $\{getBadgeStyle(item.type)\}">\
-                      $\{item.type\}\
-                    </span>\
-                    <span class="inline-flex items-center gap-1 rounded-md border border-slate-700/80 bg-slate-900/90 px-2.5 py-0.5 text-[11px] font-medium tabular-nums text-slate-300">\
-                      <svg class="h-3 w-3 text-amber-400/90" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">\
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />\
-                      </svg>\
-                      $\{item.targetDate\}\
-                    </span>\
-                  </div>\
-                </div>\
-              </label>\
-            `;\
-\
-            const checkbox = li.querySelector('input[type="checkbox"]');\
-            checkbox.addEventListener('change', (e) => \{\
-              watchedMap[item.id] = e.target.checked;\
-              if (!e.target.checked) delete watchedMap[item.id];\
-              saveProgress();\
-              updateOverallProgress();\
-              renderWatchlist();\
-            \});\
-\
-            list.appendChild(li);\
-          \});\
-\
-          section.appendChild(list);\
-        \}\
-\
-        container.appendChild(section);\
-      \});\
-\
-      emptyState.classList.toggle('hidden', visibleActsCount > 0);\
-    \}\
-\
-    // Event Listeners\
-    document.getElementById('search-input').addEventListener('input', (e) => \{\
-      searchQuery = e.target.value;\
-      renderWatchlist();\
-    \});\
-\
-    document.querySelectorAll('.filter-btn').forEach(btn => \{\
-      btn.addEventListener('click', () => \{\
-        activeFilter = btn.dataset.filter;\
-        document.querySelectorAll('.filter-btn').forEach(b => \{\
-          b.className = 'filter-btn rounded-lg border border-cinema-border bg-slate-900/70 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-600 hover:text-white';\
-        \});\
-        btn.className = 'filter-btn rounded-lg bg-red-600 px-3 py-1.5 text-xs font-semibold text-white transition';\
-        renderWatchlist();\
-      \});\
-    \});\
-\
-    document.getElementById('toggle-all-btn').addEventListener('click', (e) => \{\
-      if (collapsedActs.size < WATCHLIST_DATA.length) \{\
-        WATCHLIST_DATA.forEach(a => collapsedActs.add(a.id));\
-        e.target.textContent = 'Expand All';\
-      \} else \{\
-        collapsedActs.clear();\
-        e.target.textContent = 'Collapse All';\
-      \}\
-      renderWatchlist();\
-    \});\
-\
-    // Reset modal logic\
-    const resetModal = document.getElementById('reset-modal');\
-    document.getElementById('reset-btn').addEventListener('click', () => \{\
-      resetModal.classList.remove('hidden');\
-      resetModal.classList.add('flex');\
-    \});\
-    document.getElementById('cancel-reset-btn').addEventListener('click', () => \{\
-      resetModal.classList.add('hidden');\
-      resetModal.classList.remove('flex');\
-    \});\
-    document.getElementById('confirm-reset-btn').addEventListener('click', () => \{\
-      watchedMap = \{\};\
-      saveProgress();\
-      updateOverallProgress();\
-      renderWatchlist();\
-      resetModal.classList.add('hidden');\
-      resetModal.classList.remove('flex');\
-    \});\
-    resetModal.addEventListener('click', (e) => \{\
-      if (e.target === resetModal) \{\
-        resetModal.classList.add('hidden');\
-        resetModal.classList.remove('flex');\
-      \}\
-    \});\
-\
-    // Initialize\
-    updateCountdown();\
-    updateOverallProgress();\
-    renderWatchlist();\
-  </script>\
-</body>\
-</html>}
+  <!-- Main Container -->
+  <div class="mx-auto max-w-5xl px-4 py-8 sm:px-6 lg:px-8">
+
+    <!-- Header Card -->
+    <header class="rounded-2xl border border-cinema-border bg-cinema-card/90 p-6 shadow-2xl backdrop-blur-md sm:p-8">
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+        <div>
+          <div class="mb-2 inline-flex items-center gap-2 rounded-full border border-red-500/30 bg-red-500/10 px-3 py-1 text-xs font-semibold tracking-wide text-red-400">
+            <span class="h-1.5 w-1.5 rounded-full bg-red-500 animate-pulse"></span>
+            JAN 1, 2027 – DEC 17, 2027
+          </div>
+          <h1 class="text-2xl font-extrabold tracking-tight text-white sm:text-4xl">
+            Road to Secret Wars: <span class="bg-gradient-to-r from-red-500 to-amber-400 bg-clip-text text-transparent">2027 MCU Checklist</span>
+          </h1>
+          <p class="mt-2 max-w-2xl text-sm text-slate-400 sm:text-base">
+            Chronological canon watchlist with the Defenders-verse, Legacy Spider-Man/Venom, Fox X-Men, and Void cameo prep—paced across the year leading into <em>Avengers: Secret Wars</em>.
+          </p>
+        </div>
+
+        <!-- Countdown Badge -->
+        <div class="shrink-0 rounded-xl border border-cinema-border bg-slate-900/80 px-4 py-3 text-center sm:min-w-[160px]">
+          <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400" id="countdown-label">Countdown to Secret Wars</div>
+          <div class="mt-1 text-2xl font-extrabold tabular-nums text-amber-400" id="countdown-days">364</div>
+          <div class="text-xs text-slate-500">days until Dec 17, 2027</div>
+        </div>
+      </div>
+
+      <!-- Overall Progress Bar -->
+      <div class="mt-6">
+        <div class="mb-2 flex items-center justify-between text-sm">
+          <span class="font-medium text-slate-300">Overall Progress</span>
+          <div class="flex items-center gap-2">
+            <span id="overall-count" class="font-semibold tabular-nums text-white">0 / 0</span>
+            <span id="overall-percent" class="rounded-md bg-red-500/15 px-2 py-0.5 text-xs font-bold tabular-nums text-red-400">0%</span>
+          </div>
+        </div>
+        <div class="h-3 w-full overflow-hidden rounded-full bg-slate-800/90 p-0.5">
+          <div id="overall-bar" class="h-full rounded-full bg-gradient-to-r from-red-600 via-red-500 to-amber-400 transition-all duration-500 ease-out" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <!-- Controls: Search, Filters, Actions -->
+      <div class="mt-6 flex flex-col gap-3 border-t border-cinema-border pt-5 lg:flex-row lg:items-center lg:justify-between">
+        <!-- Search -->
+        <div class="relative w-full lg:max-w-xs">
+          <svg class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z" />
+          </svg>
+          <input
+            type="text"
+            id="search-input"
+            placeholder="Search movies, series, dates..."
+            class="w-full rounded-xl border border-cinema-border bg-slate-950/70 py-2 pl-9 pr-3 text-sm text-white placeholder-slate-500 outline-none transition focus:border-red-500/70 focus:ring-2 focus:ring-red-500/20"
+          />
+        </div>
+
+        <!-- Filter Pills -->
+        <div class="flex flex-wrap items-center gap-1.5" id="filter-buttons">
+          <button data-filter="all" class="filter-btn rounded-lg bg-red-600 px-3 py-1.5 text-xs font-semibold text-white transition">All</button>
+          <button data-filter="unwatched" class="filter-btn rounded-lg border border-cinema-border bg-slate-900/70 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-600 hover:text-white">Unwatched</button>
+          <button data-filter="watched" class="filter-btn rounded-lg border border-cinema-border bg-slate-900/70 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-600 hover:text-white">Watched</button>
+          <button data-filter="movies" class="filter-btn rounded-lg border border-cinema-border bg-slate-900/70 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-600 hover:text-white">Movies</button>
+          <button data-filter="series" class="filter-btn rounded-lg border border-cinema-border bg-slate-900/70 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-600 hover:text-white">Series</button>
+        </div>
+
+        <!-- Expand/Collapse & Reset -->
+        <div class="flex items-center gap-2">
+          <button id="toggle-all-btn" class="rounded-lg border border-cinema-border bg-slate-900/70 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-600 hover:text-white">
+            Collapse All
+          </button>
+          <button id="reset-btn" class="rounded-lg border border-red-900/60 bg-red-950/40 px-3 py-1.5 text-xs font-semibold text-red-400 transition hover:bg-red-900/50 hover:text-red-200">
+            Reset Progress
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Acts Container -->
+    <main id="acts-container" class="mt-6 space-y-5"></main>
+
+    <!-- Empty State -->
+    <div id="empty-state" class="mt-8 hidden rounded-2xl border border-dashed border-cinema-border bg-cinema-card/60 p-10 text-center">
+      <p class="text-base font-semibold text-slate-300">No titles match your current filter.</p>
+      <p class="mt-1 text-sm text-slate-500">Try clearing your search or switching back to "All".</p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-10 pb-6 text-center text-xs text-slate-500">
+      Progress is automatically saved in your browser's local storage. Enjoy the 2027 road to <em>Avengers: Secret Wars</em>!
+    </footer>
+  </div>
+
+  <!-- Custom Reset Confirmation Modal (No alert/confirm) -->
+  <div id="reset-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm">
+    <div class="w-full max-w-sm rounded-2xl border border-cinema-border bg-cinema-card p-6 shadow-2xl">
+      <h2 class="text-lg font-bold text-white">Reset Watchlist Progress?</h2>
+      <p class="mt-2 text-sm text-slate-400">
+        This will uncheck every movie and series in your 2027 checklist. This action cannot be undone.
+      </p>
+      <div class="mt-6 flex justify-end gap-2">
+        <button id="cancel-reset-btn" class="rounded-lg border border-cinema-border bg-slate-900 px-4 py-2 text-sm font-medium text-slate-300 transition hover:bg-slate-800 hover:text-white">
+          Cancel
+        </button>
+        <button id="confirm-reset-btn" class="rounded-lg bg-red-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-red-500">
+          Yes, Reset All
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Storage key for persistent progress
+    const STORAGE_KEY = 'mcu_secret_wars_2027_progress_v1';
+
+    // Exact finalized watchlist organized by Act with realistic, evenly paced 2027 target dates
+    const WATCHLIST_DATA = [
+      {
+        id: 'act-1',
+        title: 'Act 1: Ancient History & Early 20th Century',
+        dateRange: 'Jan 1 – Jan 13, 2027',
+        items: [
+          { id: 'eyes-of-wakanda', title: 'Eyes of Wakanda', type: 'Animated Series', year: '2025', targetDate: 'Jan 1 – Jan 5' },
+          { id: 'cap-first-avenger', title: 'Captain America: The First Avenger', type: 'Movie', year: '2011', targetDate: 'Jan 7' },
+          { id: 'agent-carter-oneshot', title: 'Marvel One-Shot: Agent Carter', type: 'Short', year: '2013', targetDate: 'Jan 9' },
+          { id: 'captain-marvel', title: 'Captain Marvel', type: 'Movie', year: '2019', targetDate: 'Jan 12' }
+        ]
+      },
+      {
+        id: 'act-2',
+        title: 'Act 2: Phase 1 & Early Heroes (2008–2012)',
+        dateRange: 'Jan 15 – Jan 29, 2027',
+        items: [
+          { id: 'iron-man-1', title: 'Iron Man', type: 'Movie', year: '2008', targetDate: 'Jan 15' },
+          { id: 'iron-man-2', title: 'Iron Man 2', type: 'Movie', year: '2010', targetDate: 'Jan 18' },
+          { id: 'incredible-hulk', title: 'The Incredible Hulk', type: 'Movie', year: '2008', targetDate: 'Jan 21' },
+          { id: 'thor-1', title: 'Thor', type: 'Movie', year: '2011', targetDate: 'Jan 24' },
+          { id: 'the-avengers', title: 'The Avengers', type: 'Movie', year: '2012', targetDate: 'Jan 28' }
+        ]
+      },
+      {
+        id: 'act-3',
+        title: 'Act 3: Phase 2 & Street-Level Rising (2012–2015)',
+        dateRange: 'Jan 31 – Mar 26, 2027',
+        items: [
+          { id: 'thor-dark-world', title: 'Thor: The Dark World', type: 'Movie', year: '2013', targetDate: 'Jan 31' },
+          { id: 'iron-man-3', title: 'Iron Man 3', type: 'Movie', year: '2013', targetDate: 'Feb 3' },
+          { id: 'cap-winter-soldier', title: 'Captain America: The Winter Soldier', type: 'Movie', year: '2014', targetDate: 'Feb 6' },
+          { id: 'gotg-1', title: 'Guardians of the Galaxy', type: 'Movie', year: '2014', targetDate: 'Feb 9' },
+          { id: 'gotg-2', title: 'Guardians of the Galaxy Vol. 2', type: 'Movie', year: '2017', targetDate: 'Feb 12' },
+          { id: 'daredevil-s1', title: 'Daredevil — Season 1', type: 'Series', year: '2015', targetDate: 'Feb 13 – Feb 20' },
+          { id: 'jessica-jones-s1', title: 'Jessica Jones — Season 1', type: 'Series', year: '2015', targetDate: 'Feb 21 – Feb 28' },
+          { id: 'age-of-ultron', title: 'Avengers: Age of Ultron', type: 'Movie', year: '2015', targetDate: 'Mar 2' },
+          { id: 'ant-man-1', title: 'Ant-Man', type: 'Movie', year: '2015', targetDate: 'Mar 4' },
+          { id: 'daredevil-s2', title: 'Daredevil — Season 2', type: 'Series', year: '2016', targetDate: 'Mar 5 – Mar 11' },
+          { id: 'luke-cage-s1', title: 'Luke Cage — Season 1', type: 'Series', year: '2016', targetDate: 'Mar 12 – Mar 17' },
+          { id: 'iron-fist-s1', title: 'Iron Fist — Season 1', type: 'Series', year: '2017', targetDate: 'Mar 18 – Mar 22' },
+          { id: 'the-defenders', title: 'The Defenders', type: 'Series', year: '2017', targetDate: 'Mar 23 – Mar 26' }
+        ]
+      },
+      {
+        id: 'act-4',
+        title: 'Act 4: Civil War, The Defenders Aftermath & The Blip (2016–2023)',
+        dateRange: 'Mar 28 – May 10, 2027',
+        items: [
+          { id: 'cap-civil-war', title: 'Captain America: Civil War', type: 'Movie', year: '2016', targetDate: 'Mar 28' },
+          { id: 'black-widow', title: 'Black Widow', type: 'Movie', year: '2021', targetDate: 'Mar 31' },
+          { id: 'black-panther', title: 'Black Panther', type: 'Movie', year: '2018', targetDate: 'Apr 3' },
+          { id: 'spider-man-homecoming', title: 'Spider-Man: Homecoming', type: 'Movie', year: '2017', targetDate: 'Apr 6' },
+          { id: 'punisher-s1', title: 'The Punisher — Season 1', type: 'Series', year: '2017', targetDate: 'Apr 7 – Apr 13' },
+          { id: 'doctor-strange-1', title: 'Doctor Strange', type: 'Movie', year: '2016', targetDate: 'Apr 15' },
+          { id: 'daredevil-s3', title: 'Daredevil — Season 3', type: 'Series', year: '2018', targetDate: 'Apr 16 – Apr 22' },
+          { id: 'thor-ragnarok', title: 'Thor: Ragnarok', type: 'Movie', year: '2017', targetDate: 'Apr 24' },
+          { id: 'punisher-s2', title: 'The Punisher — Season 2', type: 'Series', year: '2019', targetDate: 'Apr 25 – May 1' },
+          { id: 'ant-man-wasp', title: 'Ant-Man and the Wasp', type: 'Movie', year: '2018', targetDate: 'May 4' },
+          { id: 'infinity-war', title: 'Avengers: Infinity War', type: 'Movie', year: '2018', targetDate: 'May 7' },
+          { id: 'endgame', title: 'Avengers: Endgame', type: 'Movie', year: '2019', targetDate: 'May 10' }
+        ]
+      },
+      {
+        id: 'act-5',
+        title: 'Act 5: The Multiverse Opens (2023–2024)',
+        dateRange: 'May 11 – Jun 27, 2027',
+        items: [
+          { id: 'loki-s1', title: 'Loki — Season 1', type: 'Series', year: '2021', targetDate: 'May 11 – May 15' },
+          { id: 'what-if-s1', title: 'What If...? — Season 1', type: 'Animated Series', year: '2021', targetDate: 'May 16 – May 20' },
+          { id: 'wandavision', title: 'WandaVision', type: 'Series', year: '2021', targetDate: 'May 21 – May 26' },
+          { id: 'shang-chi', title: 'Shang-Chi and the Legend of the Ten Rings', type: 'Movie', year: '2021', targetDate: 'May 28' },
+          { id: 'fatws', title: 'The Falcon and the Winter Soldier', type: 'Series', year: '2021', targetDate: 'May 29 – Jun 3' },
+          { id: 'far-from-home', title: 'Spider-Man: Far From Home', type: 'Movie', year: '2019', targetDate: 'Jun 5' },
+          { id: 'eternals', title: 'Eternals', type: 'Movie', year: '2021', targetDate: 'Jun 8' },
+          { id: 'raimi-sm1', title: 'Spider-Man', type: 'Legacy Movie', year: '2002', targetDate: 'Jun 10' },
+          { id: 'raimi-sm2', title: 'Spider-Man 2', type: 'Legacy Movie', year: '2004', targetDate: 'Jun 12' },
+          { id: 'raimi-sm3', title: 'Spider-Man 3', type: 'Legacy Movie', year: '2007', targetDate: 'Jun 14' },
+          { id: 'tasm-1', title: 'The Amazing Spider-Man', type: 'Legacy Movie', year: '2012', targetDate: 'Jun 17' },
+          { id: 'tasm-2', title: 'The Amazing Spider-Man 2', type: 'Legacy Movie', year: '2014', targetDate: 'Jun 19' },
+          { id: 'venom-1', title: 'Venom', type: 'Legacy Movie', year: '2018', targetDate: 'Jun 22' },
+          { id: 'venom-2', title: 'Venom: Let There Be Carnage', type: 'Legacy Movie', year: '2021', targetDate: 'Jun 24' },
+          { id: 'no-way-home', title: 'Spider-Man: No Way Home', type: 'Movie', year: '2021', targetDate: 'Jun 27' }
+        ]
+      },
+      {
+        id: 'act-6',
+        title: 'Act 6: Multiverse of Madness & Cosmic Expansion (2024–2025)',
+        dateRange: 'Jun 30 – Sep 7, 2027',
+        items: [
+          { id: 'multiverse-of-madness', title: 'Doctor Strange in the Multiverse of Madness', type: 'Movie', year: '2022', targetDate: 'Jun 30' },
+          { id: 'hawkeye', title: 'Hawkeye', type: 'Series', year: '2021', targetDate: 'Jul 1 – Jul 6' },
+          { id: 'moon-knight', title: 'Moon Knight', type: 'Series', year: '2022', targetDate: 'Jul 7 – Jul 12' },
+          { id: 'wakanda-forever', title: 'Black Panther: Wakanda Forever', type: 'Movie', year: '2022', targetDate: 'Jul 14' },
+          { id: 'echo', title: 'Echo', type: 'Series', year: '2024', targetDate: 'Jul 15 – Jul 19' },
+          { id: 'she-hulk', title: 'She-Hulk: Attorney at Law', type: 'Series', year: '2022', targetDate: 'Jul 20 – Jul 25' },
+          { id: 'ms-marvel', title: 'Ms. Marvel', type: 'Series', year: '2022', targetDate: 'Jul 26 – Jul 31' },
+          { id: 'love-and-thunder', title: 'Thor: Love and Thunder', type: 'Movie', year: '2022', targetDate: 'Aug 2' },
+          { id: 'ironheart', title: 'Ironheart', type: 'Series', year: '2025', targetDate: 'Aug 3 – Aug 8' },
+          { id: 'werewolf-by-night', title: 'Werewolf by Night', type: 'Special', year: '2022', targetDate: 'Aug 10' },
+          { id: 'gotg-holiday', title: 'The Guardians of the Galaxy Holiday Special', type: 'Special', year: '2022', targetDate: 'Aug 12' },
+          { id: 'quantumania', title: 'Ant-Man and the Wasp: Quantumania', type: 'Movie', year: '2023', targetDate: 'Aug 15' },
+          { id: 'gotg-3', title: 'Guardians of the Galaxy Vol. 3', type: 'Movie', year: '2023', targetDate: 'Aug 18' },
+          { id: 'secret-invasion', title: 'Secret Invasion', type: 'Series', year: '2023', targetDate: 'Aug 19 – Aug 23' },
+          { id: 'the-marvels', title: 'The Marvels', type: 'Movie', year: '2023', targetDate: 'Aug 25' },
+          { id: 'loki-s2', title: 'Loki — Season 2', type: 'Series', year: '2023', targetDate: 'Aug 26 – Aug 31' },
+          { id: 'what-if-s2', title: 'What If...? — Season 2', type: 'Animated Series', year: '2023', targetDate: 'Sep 1 – Sep 4' },
+          { id: 'what-if-s3', title: 'What If...? — Season 3', type: 'Animated Series', year: '2024', targetDate: 'Sep 5 – Sep 8' }
+        ]
+      },
+      {
+        id: 'act-7',
+        title: "Act 7: The Void, Fox's X-Men & Deadpool",
+        dateRange: 'Sep 10 – Oct 18, 2027',
+        items: [
+          { id: 'blade-1998', title: 'Blade', type: 'Void Prep Movie', year: '1998', targetDate: 'Sep 10' },
+          { id: 'daredevil-2003', title: 'Daredevil', type: 'Void Prep Movie', year: '2003', targetDate: 'Sep 12' },
+          { id: 'ff-2005', title: 'Fantastic Four', type: 'Void Prep Movie', year: '2005', targetDate: 'Sep 15' },
+          { id: 'ff-2007', title: 'Fantastic Four: Rise of the Silver Surfer', type: 'Void Prep Movie', year: '2007', targetDate: 'Sep 18' },
+          { id: 'x-men-1', title: 'X-Men', type: 'Fox Movie', year: '2000', targetDate: 'Sep 21' },
+          { id: 'x2', title: 'X2', type: 'Fox Movie', year: '2003', targetDate: 'Sep 24' },
+          { id: 'x-men-3', title: 'X-Men: The Last Stand', type: 'Fox Movie', year: '2006', targetDate: 'Sep 26' },
+          { id: 'x-men-origins', title: 'X-Men Origins: Wolverine', type: 'Fox Movie', year: '2009', targetDate: 'Sep 29' },
+          { id: 'first-class', title: 'X-Men: First Class', type: 'Fox Movie', year: '2011', targetDate: 'Oct 2' },
+          { id: 'the-wolverine', title: 'The Wolverine', type: 'Fox Movie', year: '2013', targetDate: 'Oct 5' },
+          { id: 'dofp', title: 'X-Men: Days of Future Past', type: 'Fox Movie', year: '2014', targetDate: 'Oct 8' },
+          { id: 'deadpool-1', title: 'Deadpool', type: 'Fox Movie', year: '2016', targetDate: 'Oct 10' },
+          { id: 'deadpool-2', title: 'Deadpool 2', type: 'Fox Movie', year: '2018', targetDate: 'Oct 13' },
+          { id: 'logan', title: 'Logan', type: 'Fox Movie', year: '2017', targetDate: 'Oct 16' },
+          { id: 'deadpool-wolverine', title: 'Deadpool & Wolverine', type: 'Movie', year: '2024', targetDate: 'Oct 18' }
+        ]
+      },
+      {
+        id: 'act-8',
+        title: 'Act 8: The Road to Doomsday & Secret Wars',
+        dateRange: 'Oct 20 – Dec 17, 2027',
+        items: [
+          { id: 'marvel-zombies', title: 'Marvel Zombies', type: 'Animated Series', year: '2025', targetDate: 'Oct 20 – Oct 24' },
+          { id: 'wonder-man', title: 'Wonder Man', type: 'Series', year: '2026', targetDate: 'Oct 25 – Oct 31' },
+          { id: 'born-again-s1', title: 'Daredevil: Born Again — Season 1', type: 'Series', year: '2025', targetDate: 'Nov 1 – Nov 7' },
+          { id: 'born-again-s2', title: 'Daredevil: Born Again — Season 2', type: 'Series', year: '2026', targetDate: 'Nov 8 – Nov 14' },
+          { id: 'punisher-special', title: 'The Punisher: One Last Kill', type: 'Special', year: '2026', targetDate: 'Nov 16' },
+          { id: 'brand-new-day', title: 'Spider-Man: Brand New Day', type: 'Movie', year: '2026', targetDate: 'Nov 19' },
+          { id: 'born-again-s3', title: 'Daredevil: Born Again — Season 3', type: 'Series', year: '2027', targetDate: 'Nov 20 – Nov 26' },
+          { id: 'agatha-all-along', title: 'Agatha All Along', type: 'Series', year: '2024', targetDate: 'Nov 27 – Dec 1' },
+          { id: 'vision-quest', title: 'VisionQuest', type: 'Series', year: '2026', targetDate: 'Dec 2 – Dec 6' },
+          { id: 'brave-new-world', title: 'Captain America: Brave New World', type: 'Movie', year: '2025', targetDate: 'Dec 8' },
+          { id: 'thunderbolts', title: 'Thunderbolts*', type: 'Movie', year: '2025', targetDate: 'Dec 10' },
+          { id: 'ff-first-steps', title: 'The Fantastic Four: First Steps', type: 'Movie', year: '2025', targetDate: 'Dec 13' },
+          { id: 'avengers-doomsday', title: 'Avengers: Doomsday', type: 'Movie', year: '2026', targetDate: 'Dec 15' },
+          { id: 'secret-wars', title: 'Avengers: Secret Wars', type: 'Theatrical Event', year: 'Dec 17, 2027', targetDate: 'Dec 17 (Theaters)' }
+        ]
+      }
+    ];
+
+    // State
+    let watchedMap = loadProgress();
+    let collapsedActs = new Set();
+    let activeFilter = 'all';
+    let searchQuery = '';
+
+    // Helpers
+    function loadProgress() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? JSON.parse(raw) : {};
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function saveProgress() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(watchedMap));
+      } catch (e) {
+        // Ignore storage errors in restricted environments
+      }
+    }
+
+    function getBadgeStyle(type) {
+      if (type === 'Movie' || type === 'Theatrical Event') {
+        return 'bg-red-500/15 text-red-300 border-red-500/30';
+      }
+      if (type === 'Series') {
+        return 'bg-blue-500/15 text-blue-300 border-blue-500/30';
+      }
+      if (type === 'Animated Series') {
+        return 'bg-purple-500/15 text-purple-300 border-purple-500/30';
+      }
+      if (type === 'Special' || type === 'Short') {
+        return 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30';
+      }
+      if (type.includes('Legacy') || type.includes('Fox') || type.includes('Void Prep')) {
+        return 'bg-amber-500/15 text-amber-300 border-amber-500/30';
+      }
+      return 'bg-slate-700/40 text-slate-300 border-slate-600/40';
+    }
+
+    function isMovieCategory(type) {
+      return type.includes('Movie') || type === 'Theatrical Event';
+    }
+
+    function isSeriesCategory(type) {
+      return type.includes('Series') || type === 'Special' || type === 'Short';
+    }
+
+    function updateCountdown() {
+      const target = new Date('2027-12-17T00:00:00');
+      const now = new Date();
+      const diffMs = target - now;
+      const days = Math.max(0, Math.ceil(diffMs / (1000 * 60 * 60 * 24)));
+      document.getElementById('countdown-days').textContent = days.toLocaleString();
+      if (days === 0) {
+        document.getElementById('countdown-label').textContent = 'It Is Time!';
+      }
+    }
+
+    function updateOverallProgress() {
+      let total = 0;
+      let watched = 0;
+      WATCHLIST_DATA.forEach(act => {
+        act.items.forEach(item => {
+          total++;
+          if (watchedMap[item.id]) watched++;
+        });
+      });
+      const pct = total === 0 ? 0 : Math.round((watched / total) * 100);
+      document.getElementById('overall-count').textContent = `${watched} / ${total}`;
+      document.getElementById('overall-percent').textContent = `${pct}%`;
+      document.getElementById('overall-bar').style.width = `${pct}%`;
+    }
+
+    function itemMatchesFilter(item) {
+      const isWatched = !!watchedMap[item.id];
+      if (activeFilter === 'watched' && !isWatched) return false;
+      if (activeFilter === 'unwatched' && isWatched) return false;
+      if (activeFilter === 'movies' && !isMovieCategory(item.type)) return false;
+      if (activeFilter === 'series' && !isSeriesCategory(item.type)) return false;
+
+      if (searchQuery.trim() !== '') {
+        const q = searchQuery.toLowerCase();
+        const hay = `${item.title} ${item.type} ${item.year} ${item.targetDate}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    }
+
+    function renderWatchlist() {
+      const container = document.getElementById('acts-container');
+      const emptyState = document.getElementById('empty-state');
+      container.innerHTML = '';
+
+      let visibleActsCount = 0;
+
+      WATCHLIST_DATA.forEach(act => {
+        const filteredItems = act.items.filter(itemMatchesFilter);
+        if (filteredItems.length === 0) return;
+        visibleActsCount++;
+
+        const totalInAct = act.items.length;
+        const watchedInAct = act.items.filter(i => watchedMap[i.id]).length;
+        const actPct = Math.round((watchedInAct / totalInAct) * 100);
+        const isCollapsed = collapsedActs.has(act.id);
+
+        const section = document.createElement('section');
+        section.className = 'overflow-hidden rounded-2xl border border-cinema-border bg-cinema-card shadow-lg';
+
+        // Header button
+        const headerBtn = document.createElement('button');
+        headerBtn.type = 'button';
+        headerBtn.className = 'flex w-full flex-col gap-3 px-5 py-4 text-left transition hover:bg-cinema-cardHover sm:flex-row sm:items-center sm:justify-between';
+        headerBtn.addEventListener('click', () => {
+          if (collapsedActs.has(act.id)) {
+            collapsedActs.delete(act.id);
+          } else {
+            collapsedActs.add(act.id);
+          }
+          renderWatchlist();
+        });
+
+        headerBtn.innerHTML = `
+          <div class="flex items-start gap-3 sm:items-center">
+            <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-slate-800 text-slate-300 transition-transform duration-200 ${isCollapsed ? '-rotate-90' : ''} sm:mt-0">
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </span>
+            <div>
+              <h2 class="text-base font-bold text-white sm:text-lg">${act.title}</h2>
+              <p class="mt-0.5 text-xs font-medium text-slate-400">Target: ${act.dateRange}</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 pl-9 sm:pl-0">
+            <div class="w-24 overflow-hidden rounded-full bg-slate-800 h-1.5 hidden sm:block">
+              <div class="h-full rounded-full ${actPct === 100 ? 'bg-emerald-500' : 'bg-red-500'} transition-all duration-300" style="width: ${actPct}%"></div>
+            </div>
+            <span class="rounded-full border px-2.5 py-0.5 text-xs font-semibold tabular-nums ${actPct === 100 ? 'border-emerald-500/40 bg-emerald-500/15 text-emerald-300' : 'border-cinema-border bg-slate-900 text-slate-300'}">
+              ${watchedInAct} / ${totalInAct}
+            </span>
+          </div>
+        `;
+
+        section.appendChild(headerBtn);
+
+        // Items list
+        if (!isCollapsed) {
+          const list = document.createElement('ul');
+          list.className = 'divide-y divide-cinema-border/70 border-t border-cinema-border';
+
+          filteredItems.forEach(item => {
+            const isWatched = !!watchedMap[item.id];
+            const isFinale = item.id === 'secret-wars';
+
+            const li = document.createElement('li');
+            li.className = `transition ${isFinale ? 'bg-red-950/15' : ''} hover:bg-cinema-cardHover/80`;
+
+            li.innerHTML = `
+              <label class="flex cursor-pointer items-center gap-3.5 px-5 py-3.5 sm:gap-4">
+                <input type="checkbox" class="custom-checkbox sr-only" data-id="${item.id}" ${isWatched ? 'checked' : ''} />
+                <span class="checkbox-visual flex h-5 w-5 shrink-0 items-center justify-center rounded-md border border-slate-600 bg-slate-900 transition">
+                  <svg class="h-3.5 w-3.5 scale-75 text-white opacity-0 transition-all" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </span>
+
+                <div class="flex min-w-0 flex-1 flex-col gap-1.5 sm:flex-row sm:items-center sm:justify-between">
+                  <div class="min-w-0">
+                    <div class="flex flex-wrap items-center gap-2">
+                      <span class="text-sm font-semibold transition ${isWatched ? 'text-slate-500 line-through' : (isFinale ? 'text-amber-300' : 'text-slate-100')}">
+                        ${item.title}
+                      </span>
+                      <span class="text-xs font-medium text-slate-500">(${item.year})</span>
+                    </div>
+                  </div>
+
+                  <div class="flex flex-wrap items-center gap-2 shrink-0">
+                    <span class="inline-flex items-center rounded-md border px-2 py-0.5 text-[11px] font-semibold ${getBadgeStyle(item.type)}">
+                      ${item.type}
+                    </span>
+                    <span class="inline-flex items-center gap-1 rounded-md border border-slate-700/80 bg-slate-900/90 px-2.5 py-0.5 text-[11px] font-medium tabular-nums text-slate-300">
+                      <svg class="h-3 w-3 text-amber-400/90" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                      </svg>
+                      ${item.targetDate}
+                    </span>
+                  </div>
+                </div>
+              </label>
+            `;
+
+            const checkbox = li.querySelector('input[type="checkbox"]');
+            checkbox.addEventListener('change', (e) => {
+              watchedMap[item.id] = e.target.checked;
+              if (!e.target.checked) delete watchedMap[item.id];
+              saveProgress();
+              updateOverallProgress();
+              renderWatchlist();
+            });
+
+            list.appendChild(li);
+          });
+
+          section.appendChild(list);
+        }
+
+        container.appendChild(section);
+      });
+
+      emptyState.classList.toggle('hidden', visibleActsCount > 0);
+    }
+
+    // Event Listeners
+    document.getElementById('search-input').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderWatchlist();
+    });
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeFilter = btn.dataset.filter;
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.className = 'filter-btn rounded-lg border border-cinema-border bg-slate-900/70 px-3 py-1.5 text-xs font-semibold text-slate-300 transition hover:border-slate-600 hover:text-white';
+        });
+        btn.className = 'filter-btn rounded-lg bg-red-600 px-3 py-1.5 text-xs font-semibold text-white transition';
+        renderWatchlist();
+      });
+    });
+
+    document.getElementById('toggle-all-btn').addEventListener('click', (e) => {
+      if (collapsedActs.size < WATCHLIST_DATA.length) {
+        WATCHLIST_DATA.forEach(a => collapsedActs.add(a.id));
+        e.target.textContent = 'Expand All';
+      } else {
+        collapsedActs.clear();
+        e.target.textContent = 'Collapse All';
+      }
+      renderWatchlist();
+    });
+
+    // Reset modal logic
+    const resetModal = document.getElementById('reset-modal');
+    document.getElementById('reset-btn').addEventListener('click', () => {
+      resetModal.classList.remove('hidden');
+      resetModal.classList.add('flex');
+    });
+    document.getElementById('cancel-reset-btn').addEventListener('click', () => {
+      resetModal.classList.add('hidden');
+      resetModal.classList.remove('flex');
+    });
+    document.getElementById('confirm-reset-btn').addEventListener('click', () => {
+      watchedMap = {};
+      saveProgress();
+      updateOverallProgress();
+      renderWatchlist();
+      resetModal.classList.add('hidden');
+      resetModal.classList.remove('flex');
+    });
+    resetModal.addEventListener('click', (e) => {
+      if (e.target === resetModal) {
+        resetModal.classList.add('hidden');
+        resetModal.classList.remove('flex');
+      }
+    });
+
+    // Initialize
+    updateCountdown();
+    updateOverallProgress();
+    renderWatchlist();
+  </script>
+</body>
+</html>
